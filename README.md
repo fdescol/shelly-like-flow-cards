@@ -9,6 +9,19 @@ Compatible avec **Home Assistant Marketplace** (natif depuis HA `2026.11+`), **H
 
 ---
 
+## Aperçu
+
+### Flux de puissance temps réel — Mode Sombre (vue Pièces)
+![Flux de puissance temps réel en mode sombre (vue Pièces)](docs/images/power-flow-dark.png)
+
+### Flux de puissance temps réel — Mode Clair (vue Appareils)
+![Flux de puissance temps réel en mode clair (vue Appareils)](docs/images/power-flow-light.png)
+
+### Flux d'énergie par période — Mode Sombre (sélecteur de période intégré)
+![Flux d'énergie par période en mode sombre avec sélecteur de période intégré](docs/images/energy-flow-dark.png)
+
+---
+
 ## Comparatif des deux cartes
 
 | Fonctionnalité | `shelly-like-power-flow-card` | `shelly-like-energy-flow-card` |
