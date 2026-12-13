@@ -1,0 +1,12 @@
+{
+  "name": "shelly-like-flow-cards",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cartes Home Assistant de flux de puissance temps reel et d'energie par periode (style Shelly) avec editeur visuel natif",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check"
+  }
+}
